@@ -1,0 +1,67 @@
+*{
+    div{
+        border: 2px solid;
+    }
+}
+.main{
+    max-width: 100%;
+    height: 50vh;
+    flex: 1;
+    flex-direction: column;
+    display: flex;
+    border: none;
+}
+.top{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.middle{
+    flex: 2;
+    display: flex;
+    border: none;
+}
+.t1{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.t2{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.b1{
+    flex: 1;
+    flex-direction: row;
+    display: flex;
+}
+.b2{
+    flex: 3;
+    flex-direction: row;
+    display: flex;
+}
+.c1{
+    flex: 1;
+    flex-direction: row;
+    display: flex;
+}
+.c2{
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+}
+.bottom{
+    flex: 1;
+    display: flex;
+}
+.s1{
+    flex: 2;
+}
+.s2{
+    flex: 1;
+}
+.footer{
+    flex: 1;
+}
+
